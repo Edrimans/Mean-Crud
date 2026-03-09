@@ -1,0 +1,150 @@
+/* Background similar to the RPD interior lighting */
+body{
+  margin:0;
+  font-family: "Georgia", serif;
+  background: radial-gradient(circle at top, #1a1a1a, #0b0b0b);
+  color:#e6e1d9;
+}
+
+/* Main container */
+.container{
+  width:900px;
+  margin:auto;
+  padding:30px;
+}
+
+/* Title styled like an old archive plaque */
+h1{
+  text-align:center;
+  color:#d4af37;
+  letter-spacing:2px;
+  margin-bottom:5px;
+  text-shadow:0px 0px 8px rgba(212,175,55,0.6);
+}
+
+p{
+  text-align:center;
+  color:#b7b2a8;
+  margin-bottom:25px;
+}
+
+/* Card panels resembling wooden desks */
+.form, .books, .editBox, .bookDetails{
+  background:#2b1f18;
+  border:2px solid #5c4632;
+  padding:20px;
+  margin-bottom:20px;
+  border-radius:6px;
+  box-shadow:0px 0px 15px rgba(0,0,0,0.8);
+}
+
+/* Section headers */
+h2{
+  color:#d4af37;
+  border-bottom:1px solid #5c4632;
+  padding-bottom:5px;
+  margin-bottom:12px;
+}
+
+/* Inputs look like old paper fields */
+input{
+  width:100%;
+  padding:9px;
+  margin:6px 0;
+  border:1px solid #5c4632;
+  background:#f3eadc;
+  color:#000;
+  border-radius:3px;
+}
+
+/* Buttons */
+button{
+  padding:8px 16px;
+  border:none;
+  border-radius:3px;
+  cursor:pointer;
+  margin-top:8px;
+  font-weight:bold;
+  letter-spacing:0.5px;
+}
+
+/* Add button */
+button:not(.edit):not(.delete):not(.info){
+  background:#8b0000;
+  color:white;
+}
+
+button:not(.edit):not(.delete):not(.info):hover{
+  background:#a40000;
+}
+
+/* Edit button (gold/brass color like lamps) */
+.edit{
+  background:#c9a227;
+  color:black;
+  margin-right:5px;
+}
+
+.edit:hover{
+  background:#e0b932;
+}
+
+/* Delete button (danger/red theme) */
+.delete{
+  background:#7a1c1c;
+  color:white;
+}
+
+.delete:hover{
+  background:#9b2525;
+}
+
+/* Info button (blue-ish, for details) */
+.info{
+  background:#1e3a5f;
+  color:white;
+  margin-right:5px;
+}
+
+.info:hover{
+  background:#2b5284;
+}
+
+/* Table */
+table{
+  width:100%;
+  border-collapse:collapse;
+  margin-top:10px;
+}
+
+/* Table header like a wooden shelf bar */
+th{
+  background:#3a2a20;
+  color:#d4af37;
+  padding:10px;
+  border-bottom:2px solid #5c4632;
+}
+
+/* Table cells (book details) */
+td{
+  padding:10px;
+  border-bottom:1px solid #4a382a;
+  color:#e6e1d9; /* text color for book title, description, etc */
+  vertical-align:top;
+}
+
+/* Row hover effect like flashlight passing */
+tr:hover{
+  background:#3a2a20;
+}
+
+/* Book details box styling */
+.bookDetails input{
+  margin-bottom:6px;
+}
+
+.bookDetails button{
+  background:#8b0000;
+  color:white;
+  margin-top:10px;
+}
